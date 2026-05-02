@@ -1,0 +1,2450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<style>
+
+
+/* ================= ABOUT SECTION ================= */
+
+#about{
+  padding:80px 20px;
+  background:#f8fafc;
+}
+
+/* HERO */
+#about .hero{
+  text-align:center;
+  padding:40px 20px;
+}
+
+#about .hero h1{
+  font-size:2.5rem;
+  color:#1e293b;
+}
+
+#about .hero p{
+  color:#64748b;
+  margin-top:10px;
+}
+
+/* SECTION TEXT */
+#about .section{
+  max-width:1000px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+#about .section h2{
+  margin-bottom:10px;
+  color:#16a34a;
+}
+
+#about .section p{
+  line-height:1.7;
+  color:#475569;
+}
+
+/* SEO HIGHLIGHT */
+#about .seo-highlight{
+  text-align:center;
+  padding:60px 20px;
+  background:linear-gradient(135deg,#16a34a,#22c55e);
+  color:white;
+  border-radius:12px;
+  margin:40px auto;
+  max-width:1000px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+#about .seo-highlight h2{
+  font-size:2rem;
+}
+
+#about .seo-highlight span{
+  display:block;
+  font-size:2.3rem;
+  font-weight:700;
+  margin:10px 0;
+}
+
+/* CARDS */
+#about .cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:25px;
+  margin-top:20px;
+}
+
+#about .card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  border-left:5px solid #16a34a;
+  transition:0.3s;
+}
+
+#about .card:hover{
+  transform:translateY(-5px);
+}
+
+#about .card h3{
+  color:#16a34a;
+  margin-bottom:10px;
+}
+
+/* WHY LIST */
+#about .why ul{
+  padding-left:20px;
+}
+
+#about .why li{
+  margin-bottom:10px;
+  color:#334155;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+  #about .hero h1{
+    font-size:2rem;
+  }
+
+  #about .seo-highlight h2{
+    font-size:1.5rem;
+  }
+
+  #about .seo-highlight span{
+    font-size:1.8rem;
+  }
+}
+
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{background:#f4fbf6;color:#2e3d2f;}
+
+/* NAVBAR */
+.navbar{
+  height:70px;              /* fixed navbar height */
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 40px;
+}
+
+.navbar a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#2d6a4f;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:80px 20px;
+  background:linear-gradient(#e9f7ef,#f4fbf6);
+}
+
+.hero h2{font-size:2.5rem;color:#2d6a4f;}
+.hero p{margin:15px 0;color:#344e41;}
+
+.btn{
+  padding:12px 25px;
+  background:#52b788;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* FEATURES */
+.features{
+  display:flex;
+  flex-wrap:wrap;
+  gap:30px;
+  padding:40px;
+  justify-content:center;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  width:300px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* FOOTER */
+.footer{
+  background:#d8f3dc;
+  padding:40px 20px;
+}
+
+.footer-container{
+  display:flex;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.footer-box{flex:1;min-width:250px;}
+
+.footer-box a{display:block;margin:5px 0;color:#344e41;text-decoration:none;}
+
+.footer-bottom{text-align:center;margin-top:20px;}
+
+
+/* NAVBAR (FINAL CLEAN) */
+.navbar{
+  height:70px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 40px;
+  background:#ffffff;
+  border-bottom:1px solid #e2e8f0;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+/* LOGO (LEFT CORNER PERFECT) */
+.logo{
+  display:flex;
+  align-items:center;
+}
+
+.logo img{
+  height:150px;        /* PERFECT SIZE */
+  width:auto;
+  display:block;
+}
+
+/* NAV LINKS */
+.nav-links{
+  display:flex;
+  align-items:center;
+  margin-left:auto;   /* pushes menu to right */
+}
+
+.nav-links a{
+  margin-left:25px;
+  text-decoration:none;
+  color:#1e293b;
+  font-weight:500;
+  position:relative;
+  transition:0.3s;
+}
+
+@media(max-width:768px){
+  .navbar{
+    padding:0 20px;
+    height:60px;
+  }
+
+  .logo img{
+    height:80px;
+  }
+}
+/* HOVER EFFECT */
+.nav-links a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0%;
+  height:2px;
+  background:#16a34a;
+  transition:0.3s;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+/* CONTACT BUTTON */
+.contact-btn{
+  background:#16a34a;
+  color:#fff !important;
+  padding:8px 16px;
+  border-radius:6px;
+}
+
+.contact-btn:hover{
+  background:#15803d;
+}
+
+/* MENU ICON */
+.menu-toggle{
+  display:none;
+  font-size:28px;
+  cursor:pointer;
+}
+
+/* MOBILE STYLE */
+@media(max-width:768px){
+
+  .menu-toggle{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:70px;
+    right:0;
+    background:#fff;
+    width:100%;
+    flex-direction:column;
+    align-items:center;
+    display:none;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+  }
+
+  .nav-links a{
+    margin:15px 0;
+    font-size:16px;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+}
+
+#products .product-view{
+  display:none;
+  position:relative;   /* 🔥 FIX */
+  width:100%;
+  background:#ffffff;
+  padding:40px 20px;
+}
+
+/* PRODUCT DETAILS LAYOUT */
+.product-flex{
+  display:flex;
+  gap:40px;
+  max-width:1100px;
+  margin:auto;
+  flex-wrap:wrap;
+}
+
+/* CARD FIX */
+.products .card{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  border-radius:12px;
+  overflow:hidden;
+  background:#fff;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+/* IMAGE FIX */
+.products .card img{
+  width:100%;
+  height:220px;
+  object-fit:contain;     /* full image visible */
+  object-position:center;
+  background:#f8fafc;
+  padding:15px;
+  display:block;
+}
+/* CONTENT FIX */
+.card-content{
+  padding:15px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  flex-grow:1;
+}
+
+/* TITLE */
+.card-content h3{
+  font-size:18px;
+  color:#1e293b;
+}
+
+/* TAGLINE */
+.tagline{
+  font-size:14px;
+  color:#64748b;
+  margin:8px 0;
+}
+
+/* BUTTON ALIGN */
+.card-content .btn{
+  margin-top:auto;   /* 🔥 pushes button to bottom */
+  width:100%;
+}
+
+/* HOVER EFFECT */
+.products .card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+.product-details{
+  flex:1;
+}
+
+.product-details table{
+  width:100%;
+  margin:15px 0;
+  border-collapse:collapse;
+}
+
+.product-details td{
+  padding:8px;
+  border-bottom:1px solid #ddd;
+}
+
+/* BACK BUTTON */
+.back{
+  margin-bottom:20px;
+  padding:8px 15px;
+  border:none;
+  background:#2d6a4f;
+  color:#fff;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+/* PRODUCTS SECTION */
+#products{
+  padding:60px 20px;
+  background:#f9fafb;
+  text-align:center;
+}
+
+#products h2{
+  font-size:2rem;
+  margin-bottom:20px;
+  color:#1e293b;
+}
+
+/* FILTER BUTTONS */
+.filters{
+  margin-bottom:30px;
+}
+
+.filters button{
+  padding:10px 20px;
+  margin:5px;
+  border:none;
+  border-radius:25px;
+  background:#e2e8f0;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.filters button.active,
+.filters button:hover{
+  background:#16a34a;
+  color:white;
+}
+
+/* PRODUCT GRID */
+.products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+  max-width:1200px;
+  margin:auto;
+}
+
+/* PRODUCT CARD */
+.products .card{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  height:100%;                 /* equal height */
+}
+
+.products .card:hover{
+  transform:translateY(-8px);
+}
+
+
+/* CONTENT */
+.card-content{
+  padding:15px;
+  text-align:left;
+}
+
+.card-content h3{
+  font-size:18px;
+  color:#1e293b;
+}
+
+.tagline{
+  font-size:14px;
+  color:#64748b;
+  margin:8px 0;
+}
+
+/* BUTTON */
+.card-content .btn{
+  width:100%;
+  margin-top:10px;
+  background:#16a34a;
+}
+
+#products .card-content{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  height:150px;
+}
+
+.products .card:hover{
+  box-shadow:0 15px 35px rgba(22,163,74,0.2);
+}
+
+
+
+</style>
+</head>
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("active");
+}
+
+
+  const data = {
+
+  magnesium:{
+  title:"Magnesium Sulphate",
+  img:"images/MAGNESIUM_SULPHATE.png",
+  desc:"Magnesium Sulphate (MgSO₄) is a highly effective inorganic salt widely used in agriculture, pharmaceuticals, and industrial applications. It serves as an essential nutrient source providing magnesium and sulfur, which are vital for plant growth and chlorophyll production. In agriculture, it improves soil fertility and crop yield. In pharmaceuticals, it is used in therapeutic formulations, while in industrial processes it is utilized in textile processing, paper manufacturing, and water treatment due to its high solubility and chemical stability.",
+  specs:[
+  ["Formula","MgSO₄"],
+  ["Purity","98%+"],
+  ["Appearance","White crystalline powder"],
+  ["Solubility","Water soluble"],
+  ["Packaging","25/50 Kg bags"]
+  ],
+  apps:["Fertilizers","Pharma","Textiles","Water treatment"]
+  },
+
+  potassium:{
+  title:"Potassium Sulphate",
+  img:"images/POTASSIUM_SULPHATE.png",
+  desc:"Potassium Sulphate (K₂SO₄) is a premium fertilizer known for providing potassium and sulfur without adding chloride, making it ideal for sensitive crops. It enhances crop quality, improves resistance to diseases, and increases yield. Its high purity and balanced nutrient composition make it a preferred choice in modern agriculture and horticulture practices.",
+  specs:[
+  ["Formula","K₂SO₄"],
+  ["Purity","99%"],
+  ["Form","Granular"],
+  ["Solubility","Moderate"]
+  ],
+  apps:["Agriculture","Fertilizers"]
+  },
+
+  ferrous:{
+  title:"Ferrous Sulphate",
+  img:"images/FERROUS_SULPHATE.png",
+  desc:"Ferrous Sulphate (FeSO₄) is widely used as an iron supplement in agriculture and water treatment. It helps correct iron deficiency in soil, improving plant growth and productivity. It is also used in water purification processes and as a reducing agent in industrial applications.",
+  specs:[
+  ["Formula","FeSO₄"],
+  ["Appearance","Green crystals"],
+  ["Purity","95%+"]
+  ],
+  apps:["Agriculture","Water treatment"]
+  },
+
+  calcium:{
+  title:"Calcium Chloride",
+  img:"images/CALCIUM_CHLORIDE.png",
+  desc:"Calcium Chloride (CaCl₂) is a highly soluble inorganic salt widely used for moisture control, de-icing, and dust suppression. It has strong hygroscopic properties, making it highly effective in absorbing moisture from the environment. It is also used in construction, refrigeration, and food processing industries.",
+  specs:[
+  ["Formula","CaCl₂"],
+  ["Purity","90%+"],
+  ["Form","Flakes/Powder"]
+  ],
+  apps:["De-icing","Dust control","Construction"]
+  },
+
+  ammonium:{
+  title:"Ammonium Chloride",
+  img:"images/AMMONIUM_CHLORIDE.png",
+  desc:"Ammonium Chloride (NH₄Cl) is a versatile chemical used in fertilizers, batteries, and metalwork. It provides nitrogen to plants and is also used as a flux in metal processing industries.",
+  specs:[
+  ["Formula","NH₄Cl"],
+  ["Appearance","White crystals"],
+  ["Purity","99%"]
+  ],
+  apps:["Fertilizer","Battery","Metalwork"]
+  },
+
+  potassium_chloride:{
+  title:"Potassium Chloride",
+  img:"images/POTASSIUM_CHLORIDE.png",
+  desc:"Potassium Chloride (KCl) is one of the most commonly used potassium fertilizers. It supports plant growth and improves crop yield. It is also used in food processing and chemical industries.",
+  specs:[
+  ["Formula","KCl"],
+  ["Purity","98%"],
+  ["Form","Granules"]
+  ],
+  apps:["Agriculture","Fertilizer"]
+  },
+
+  sodium_sulphide:{
+  title:"Sodium Sulphide",
+  img:"images/SODIUM_SULPHIDE.png",
+  desc:"Sodium Sulphide (Na₂S) is widely used in leather processing, textile dyeing, and paper industries. It acts as a reducing agent and is essential in dehairing hides and skins in leather production.",
+  specs:[
+  ["Formula","Na₂S"],
+  ["Appearance","Yellow flakes"],
+  ["Purity","60%"]
+  ],
+  apps:["Leather","Textiles","Paper"]
+  },
+
+  dcp:{
+  title:"Dicalcium Phosphate",
+  img:"images/DICALCIUM_PHOSPHATE.png",
+  desc:"Dicalcium Phosphate (CaHPO₄) is a high-quality feed additive used in animal nutrition. It provides essential calcium and phosphorus for bone development and growth.",
+  specs:[
+  ["Formula","CaHPO₄"],
+  ["Grade","Feed"],
+  ["Purity","98%"]
+  ],
+  apps:["Animal feed"]
+  },
+
+  sodium:{
+  title:"Sodium Bi Sulphite",
+  img:"images/SODIUM_BI_SULPHITE.png",
+  desc:"Sodium Bi Sulphite is a versatile chemical used in water treatment, textiles, and food processing industries. It acts as a reducing agent and helps remove chlorine effectively.",
+  specs:[
+  ["Formula","NaHSO₃"],
+  ["Purity","98%"],
+  ["Appearance","White powder"]
+  ],
+  apps:["Water treatment","Textiles"]
+  },
+
+  aluminium_hydroxide:{
+  title:"Aluminium Hydroxide",
+  img:"images/ALUMINIUM_HYDROXIDE.png",
+  desc:"Aluminium Hydroxide is widely used in pharmaceuticals, water purification, and as a flame retardant material in plastics.",
+  specs:[
+  ["Formula","Al(OH)₃"],
+  ["Form","Powder"],
+  ["Purity","99%"]
+  ],
+  apps:["Pharma","Water treatment"]
+  },
+
+  hcl:{
+  title:"Hydrochloric Acid",
+  img:"images/HYDROCHLORIC_ACID.png",
+  desc:"Hydrochloric Acid is a strong mineral acid used in steel cleaning, pH control, and chemical processing industries.",
+  specs:[
+  ["Formula","HCl"],
+  ["Purity","30-35%"],
+  ["Appearance","Liquid"]
+  ],
+  apps:["Cleaning","Chemical processing"]
+  },
+
+  sulfuric:{
+  title:"Sulfuric Acid",
+  img:"images/SULFURIC_ACID.png",
+  desc:"Sulfuric Acid is one of the most important industrial chemicals used in fertilizers, batteries, and chemical synthesis.",
+  specs:[
+  ["Formula","H₂SO₄"],
+  ["Purity","98%"]
+  ],
+  apps:["Fertilizer","Battery"]
+  },
+
+  naoh:{
+  title:"Sodium Hydroxide",
+  img:"images/SODIUM_HYDROXIDE.png",
+  desc:"Sodium Hydroxide is a strong alkali widely used in soap, paper, and textile industries.",
+  specs:[
+  ["Formula","NaOH"],
+  ["Purity","99%"]
+  ],
+  apps:["Soap","Paper"]
+  },
+
+  aluminium_chloride:{
+  title:"Aluminium Chloride",
+  img:"images/ALUMINIUM_CHLORIDE.png",
+  desc:"Aluminium Chloride is used as a catalyst in various chemical reactions.",
+  specs:[
+  ["Formula","AlCl₃"],
+  ["Purity","98%"]
+  ],
+  apps:["Catalyst"]
+  },
+
+  ahc:{
+  title:"Aluminium Hydroxide Chloride (AHC)",
+  img:"images/AHC.jpg",
+  desc:"AHC is used in water treatment and industrial applications as a coagulant.",
+  specs:[
+  ["Form","Liquid"],
+  ["Use","Coagulant"]
+  ],
+  apps:["Water treatment"]
+  },
+
+  alum_liquid:{
+  title:"Aluminium Sulphate (Liquid)",
+  img:"images/alum Liquid.jpg",
+  desc:"Liquid Alum is used in water purification and paper industries.",
+  specs:[
+  ["Form","Liquid"],
+  ["Purity","48%"]
+  ],
+  apps:["Water treatment","Paper"]
+  },
+
+  alum_lumps:{
+  title:"Aluminium Sulphate (Lumps)",
+  img:"images/alum.jpg",
+  desc:"Aluminium Sulphate lumps are widely used in water treatment.",
+  specs:[
+  ["Form","Solid lumps"],
+  ["Purity","98%"]
+  ],
+  apps:["Water treatment"]
+  },
+
+  alum_powder:{
+  title:"Aluminium Sulphate (Powder)",
+  img:"images/AS powder.jfif",
+  desc:"Powder form alum used for industrial and purification purposes.",
+  specs:[
+  ["Form","Powder"],
+  ["Purity","98%"]
+  ],
+  apps:["Water purification"]
+  },
+
+  baking:{
+  title:"Baking Powder",
+  img:"images/Baking Powder.jfif",
+  desc:"Baking Powder is a leavening agent widely used in food industry.",
+  specs:[
+  ["Form","Powder"]
+  ],
+  apps:["Food industry"]
+  },
+
+  color:{
+  title:"Color Fixer",
+  img:"images/color.jpg",
+  desc:"Color Fixer improves dye stability and color retention in textiles.",
+  specs:[
+  ["Form","Liquid"]
+  ],
+  apps:["Textiles"]
+  },
+
+  paper:{
+  title:"Paper Sizing Chemicals",
+  img:"images/Paper Sizing Chemicals.jfif",
+  desc:"Used in paper manufacturing to improve strength and finish.",
+  specs:[
+  ["Use","Sizing"]
+  ],
+  apps:["Paper industry"]
+  },
+
+  stp:{
+  title:"STP Chemicals",
+  img:"images/STP.png",
+  desc:"Sewage treatment chemicals used for wastewater purification.",
+  specs:[
+  ["Use","Water treatment"]
+  ],
+  apps:["STP plants"]
+  },
+
+  sodium_aluminium:{
+  title:"Sodium Aluminium Sulphate",
+  img:"images/SAS Powder.jpg",
+  desc:"Used in food, water treatment, and industrial processes.",
+  specs:[
+  ["Form","Powder"]
+  ],
+  apps:["Water treatment"]
+  },
+
+  pac:{
+  title:"Poly Aluminium Chloride",
+  img:"images/pac.jpg",
+  desc:"PAC is an efficient coagulant used in water treatment.",
+  specs:[
+  ["Form","Liquid/Powder"]
+  ],
+  apps:["Water treatment"]
+  },
+
+  zinc:{
+  title:"Zinc Sulphate",
+  img:"images/zinc.jpghttps://chemifschemical.com/?utm_source=chatgpt.com#applications",
+  desc:"Zinc Sulphate is used in agriculture and supplements.",
+  specs:[
+  ["Formula","ZnSO₄"]
+  ],
+  apps:["Agriculture"]
+  }
+
+  };;
+
+  function openProduct(name){
+  document.getElementById("productList").style.display="none";
+  document.getElementById("productView").style.display="block";
+
+  let p=data[name];
+
+  document.getElementById("pTitle").innerText=p.title;
+  document.getElementById("pImg").src=p.img;
+  document.getElementById("pDesc").innerText=p.desc;
+
+  let table=document.getElementById("pSpecs");
+  table.innerHTML="";
+  p.specs.forEach(s=>{
+    let row=table.insertRow();
+    row.insertCell(0).innerText=s[0];
+    row.insertCell(1).innerText=s[1];
+  });
+
+  let apps=document.getElementById("pApps");
+  apps.innerHTML="";
+  p.apps.forEach(a=>{
+    let li=document.createElement("li");
+    li.innerText=a;
+    apps.appendChild(li);
+  });
+}
+
+function closeProduct(){
+  document.getElementById("productView").style.display="none";
+  document.getElementById("productList").style.display="grid";
+}
+
+function filterProduct(category){
+  let cards=document.querySelectorAll("#productList .card");
+  let buttons=document.querySelectorAll(".filters button");
+
+  buttons.forEach(btn=>btn.classList.remove("active"));
+  event.target.classList.add("active");
+
+  cards.forEach(card=>{
+    if(category==="all" || card.dataset.category===category){
+      card.style.display="block";
+    }else{
+      card.style.display="none";
+    }
+  });
+}
+</script>
+
+
+<body>
+
+<div class="navbar">
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="images/logo.png" alt="Green Solutions Logo">
+  </div>
+
+  <!-- MENU ICON (MOBILE) -->
+  <div class="menu-toggle" onclick="toggleMenu()">
+    ☰
+  </div>
+
+  <!-- NAV LINKS -->
+  <div class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#application">Applications</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#news">News</a>
+    <a href="#contact" class="contact-btn">Contact</a>
+  </div>
+
+</div>
+<section id="home" class="hero">
+  <h2>Trusted Water Treatment Chemical Solutions</h2>
+  <p>Delivering Quality, Innovation & Sustainability Since 2022</p>
+  <a href="#products"><button class="btn">Explore Products</button></a>
+</section>
+
+<section id="about" class="features" data-aos="fade-up">
+
+  <div class="card">
+    <h3>⚗️ Advanced Manufacturing</h3>
+    <p>High-quality chemicals like PAC, HCL & Sulphuric Acid.</p>
+  </div>
+
+  <div class="card">
+    <h3>🌍 Global Supply</h3>
+    <p>Reliable domestic & international delivery.</p>
+  </div>
+
+  <div class="card">
+    <h3>🏆 Certified Quality</h3>
+    <p>Strict quality control & industry standards.</p>
+  </div>
+
+</section>
+
+<section id="about" data-aos="fade-up">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Us | Green Solutions Pvt Ltd</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>About Us</h1>
+    <p>Delivering high-quality chemical solutions with trust, innovation, and sustainability.</p>
+  </div>
+
+  <!-- COMPANY INTRO -->
+  <div class="section">
+    <h2>Who We Are</h2>
+    <p>
+      Green Solutions Pvt Ltd is a trusted name in the chemical industry, providing high-quality 
+      industrial, water treatment, and specialty chemicals. We are committed to delivering 
+      reliable and efficient chemical solutions to meet the diverse needs of our clients.
+    </p>
+    <p>
+      With a strong focus on quality, innovation, and customer satisfaction, we serve multiple 
+      industries including water treatment, agriculture, textiles, pharmaceuticals, and manufacturing.
+    </p>
+  </div>
+
+  <div class="seo-highlight">
+    <h2>
+      Manufacturing Capacity of 
+      <span>9000 MT per Month</span>
+    </h2>
+    <p>
+      Green Solutions Pvt Ltd is a leading manufacturer of high-quality industrial and water treatment chemicals with a large-scale production capacity, ensuring consistent supply and superior product quality.
+    </p>
+  </div>
+
+  <!-- MISSION & VISION -->
+  <div class="section">
+    <div class="cards">
+
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>
+          To provide high-quality chemical products that enhance industrial efficiency while 
+          maintaining environmental responsibility and customer satisfaction.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>
+          To become a leading chemical solutions provider known for innovation, sustainability, 
+          and excellence in service across global markets.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- WHY CHOOSE US -->
+  <div class="section why">
+    <h2>Why Choose Us</h2>
+    <ul>
+      <li>✔ High-quality and reliable chemical products</li>
+      <li>✔ Competitive pricing and timely delivery</li>
+      <li>✔ Strong industry expertise and experience</li>
+      <li>✔ Customer-focused approach</li>
+      <li>✔ Wide range of industrial and specialty chemicals</li>
+    </ul>
+  </div>
+</section>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products</title>
+
+<!-- 🔥 PREMIUM FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+
+<section id="products" data-aos="fade-up">
+
+<h2>Our Products</h2>
+
+
+  <div class="filters">
+    <button onclick="filterProduct('all')" class="active">All</button>
+    <button onclick="filterProduct('industrial')">Industrial Chemicals</button>
+    <button onclick="filterProduct('water')">Water Treatment</button>
+    <button onclick="filterProduct('special')">Specialty</button>
+  </div>
+
+
+  <!-- PRODUCTS -->
+  <div class="products" id="productList">
+
+   <!-- AHC -->
+<div class="card" data-category="water">
+  <img src="images/AHC.jpg">
+  <div class="card-content">
+    <h3>AHC (Aluminium Hydroxy Chloride)</h3>
+    <p class="tagline">Advanced coagulant for superior water clarification</p>
+    <button class="btn" onclick="openProduct('ahc')">Know More</button>
+  </div>
+</div>
+
+<!-- PAC -->
+<div class="card" data-category="water">
+  <img src="images/pac.jpg">
+  <div class="card-content">
+    <h3>Poly Aluminium Chloride</h3>
+    <p class="tagline">Efficient coagulant for water purification</p>
+    <button class="btn" onclick="openProduct('pac')">Know More</button>
+  </div>
+</div>
+
+<!-- HCL -->
+<div class="card" data-category="industrial">
+  <img src="images/HYDROCHLORIC_ACID.png">
+  <div class="card-content">
+    <h3>Hydrochloric Acid</h3>
+    <p class="tagline">Strong acid for industrial cleaning & pH control</p>
+    <button class="btn" onclick="openProduct('hcl')">Know More</button>
+  </div>
+</div>
+
+<!-- Sulfuric -->
+<div class="card" data-category="industrial">
+  <img src="images/SULFURIC_ACID.png">
+  <div class="card-content">
+    <h3>Sulfuric Acid</h3>
+    <p class="tagline">Highly efficient acid for industrial processing</p>
+    <button class="btn" onclick="openProduct('sulfuric')">Know More</button>
+  </div>
+</div> 
+
+  <!-- INDUSTRIAL -->
+  <div class="card" data-category="industrial">
+    <img src="images/MAGNESIUM_SULPHATE.png">
+    <div class="card-content">
+      <h3>Magnesium Sulphate</h3>
+      <p class="tagline">High purity compound for agriculture & pharma use</p>
+      <button class="btn" onclick="openProduct('magnesium')">Know More</button>
+    </div>
+  </div>
+
+  <div class="card" data-category="industrial">
+      <div class="img-box">
+        <img src="images/POTASSIUM_SULPHATE.png" alt="Potassium Sulphate">
+      </div>
+    <div class="card-content">
+      <h3>Potassium Sulphate</h3>
+      <p class="tagline">Premium fertilizer for enhanced crop yield</p>
+      <button class="btn" onclick="openProduct('potassium')">Know More</button>
+    </div>
+  </div>
+
+  <div class="card" data-category="industrial">
+    <img src="images/FERROUS_SULPHATE.png">
+    <div class="card-content">
+      <h3>Ferrous Sulphate</h3>
+      <p class="tagline">Effective iron supplement for soil enrichment</p>
+      <button class="btn" onclick="openProduct('ferrous')">Know More</button>
+    </div>
+  </div>
+
+  <div class="card" data-category="industrial">
+    <img src="images/CALCIUM_CHLORIDE.png">
+    <div class="card-content">
+      <h3>Calcium Chloride</h3>
+      <p class="tagline">Fast-acting moisture absorber & de-icing agent</p>
+      <button class="btn" onclick="openProduct('calcium')">Know More</button>
+    </div>
+  </div>
+
+  <div class="card" data-category="industrial">
+    <img src="images/AMMONIUM_CHLORIDE.png">
+    <div class="card-content">
+      <h3>Ammonium Chloride</h3>
+      <p class="tagline">Versatile chemical for fertilizers & batteries</p>
+      <button class="btn" onclick="openProduct('ammonium')">Know More</button>
+    </div>
+  </div>
+
+  <div class="card" data-category="industrial">
+    <img src="images/POTASSIUM_CHLORIDE.png">
+    <div class="card-content">
+      <h3>Potassium Chloride</h3>
+      <p class="tagline">Essential nutrient source for plant growth</p>
+      <button class="btn" onclick="openProduct('potassium_chloride')">Know More</button>
+
+    </div>
+  </div>
+
+  <div class="card" data-category="industrial">
+    <img src="images/SODIUM_SULPHIDE.png">
+    <div class="card-content">
+      <h3>Sodium Sulphide</h3>
+      <p class="tagline">Powerful agent for leather & textile processing</p>
+      <button class="btn" onclick="openProduct('sodium_sulphide')">Know More</button>
+    </div>
+  </div>
+
+  <div class="card" data-category="industrial">
+    <img src="images/DICALCIUM_PHOSPHATE.png">
+    <div class="card-content">
+      <h3>Dicalcium Phosphate</h3>
+      <p class="tagline">High-quality feed additive for animal nutrition</p>
+      <button class="btn" onclick="openProduct('dcp')">Know More</button>
+    </div>
+  </div>
+
+  <div class="card" data-category="industrial">
+    <img src="images/SODIUM_BI_SULPHITE.png">
+    <div class="card-content">
+      <h3>Sodium Bi Sulphite</h3>
+      <p class="tagline">Reliable reducing agent for water treatment</p>
+      <button class="btn" onclick="openProduct('sodium')">Know More</button>
+    </div>
+  </div>
+
+  <div class="card" data-category="industrial">
+    <img src="images/ALUMINIUM_HYDROXIDE.png">
+    <div class="card-content">
+      <h3>Aluminium Hydroxide</h3>
+      <p class="tagline">Widely used compound for pharma & chemicals</p>
+      <button class="btn" onclick="openProduct('aluminium_hydroxide')">Know More</button>
+    </div>
+  </div>
+
+
+  <div class="card" data-category="industrial">
+    <img src="images/SODIUM_HYDROXIDE.png">
+    <div class="card-content">
+      <h3>Sodium Hydroxide</h3>
+      <p class="tagline">Powerful alkali for cleaning & manufacturing</p>
+      <button class="btn" onclick="openProduct('naoh')">Know More</button>
+    </div>
+  </div>
+
+  <!-- SPECIAL -->
+  <div class="card" data-category="special">
+    <img src="images/Baking Powder.jfif">
+    <div class="card-content">
+      <h3>Baking Powder</h3>
+      <p class="tagline">High-quality leavening agent for food industry</p>
+      <button class="btn" onclick="openProduct('baking')">Know More</button>
+    </div>
+  </div>
+
+  <div class="card" data-category="special">
+    <img src="images/color.jpg">
+    <div class="card-content">
+      <h3>Color Fixer</h3>
+      <p class="tagline">Enhances color durability in textiles</p>
+      <button class="btn" onclick="openProduct('color')">Know More</button>
+    </div>
+  </div>
+
+  <!-- Aluminium Sulphate Liquid -->
+  <div class="card" data-category="water">
+    <img src="images/alum Liquid.jpg">
+    <div class="card-content">
+      <h3>Aluminium Sulphate (Liquid)</h3>
+      <p class="tagline">Fast-acting solution for water treatment processes</p>
+      <button class="btn" onclick="openProduct('alum_liquid')">Know More</button>
+    </div>
+  </div>
+
+  <!-- Aluminium Sulphate Lumps -->
+  <div class="card" data-category="industrial">
+    <img src="images/alum.jpg">
+    <div class="card-content">
+      <h3>Aluminium Sulphate (Lumps)</h3>
+      <p class="tagline">Reliable coagulant for paper & water industries</p>
+      <button class="btn" onclick="openProduct('alum_lumps')">Know More</button>
+    </div>
+  </div>
+
+  <!-- Aluminium Sulphate Powder -->
+  <div class="card" data-category="industrial">
+    <img src="images/AS powder.jfif">
+    <div class="card-content">
+      <h3>Aluminium Sulphate (Powder)</h3>
+      <p class="tagline">High purity powder for efficient treatment applications</p>
+      <button class="btn" onclick="openProduct('alum_powder')">Know More</button>
+    </div>
+  </div>
+
+  <!-- Paper Sizing Chemicals -->
+  <div class="card" data-category="special">
+    <img src="images/Paper Fixing Agent.jfif">
+    <div class="card-content">
+      <h3>Paper Sizing Chemicals</h3>
+      <p class="tagline">Improves paper strength & printability</p>
+      <button class="btn" onclick="openProduct('paper')">Know More</button>
+    </div>
+  </div>
+
+  <!-- STP Chemical -->
+  <div class="card" data-category="water">
+    <img src="images/stp.jpg">
+    <div class="card-content">
+      <h3>STP Chemicals</h3>
+      <p class="tagline">Complete solution for sewage treatment plants</p>
+      <button class="btn" onclick="openProduct('stp')">Know More</button>
+    </div>
+  </div>
+
+  <!-- Sodium Aluminium Sulphate -->
+  <div class="card" data-category="industrial">
+    <img src="images/SAS Powder.jpg">
+    <div class="card-content">
+      <h3>Sodium Aluminium Sulphate</h3>
+      <p class="tagline">Effective additive for food & water treatment</p>
+      <button class="btn" onclick="openProduct('sodium_aluminium')">Know More</button>
+    </div>
+  </div>
+
+  <!-- Zinc Sulphate -->
+  <div class="card" data-category="industrial">
+    <img src="images/zinc.jpg">
+    <div class="card-content">
+      <h3>Zinc Sulphate (ZnSO₄)</h3>
+      <p class="tagline">Essential micronutrient for agriculture & industry</p>
+      <button class="btn" onclick="openProduct('zinc')">Know More</button>
+    </div>
+  </div>
+
+  <!-- Dicalcium Phosphate FIX (IMPORTANT BUG FIX) -->
+  <div class="card" data-category="industrial">
+    <img src="images/DICALCIUM_PHOSPHATE.png">
+    <div class="card-content">
+      <h3>Dicalcium Phosphate</h3>
+      <p class="tagline">Premium mineral supplement for animal feed</p>
+      <button class="btn" onclick="openProduct('dcp')">Know More</button>
+    </div>
+  </div>
+
+  </div>
+
+  <!-- 🔥 PRODUCT DETAIL -->
+  <div id="productView" class="product-view">
+
+  <div class="header">
+  <button class="back" onclick="closeProduct()">← Back</button>
+  <h3 id="pTitle"></h3>
+  </div>
+
+  <div class="product-container">
+
+  <div class="product-flex">
+
+  <img id="pImg" class="product-img">
+
+  <div class="product-details">
+  <p id="pDesc" class="desc"></p>
+
+  <h3>Specifications</h3>
+  <table id="pSpecs"></table>
+
+  <h3>Applications</h3>
+  <ul id="pApps"></ul>
+
+  </div>
+
+  </div>
+
+  </div>
+
+  </div>
+
+</section>
+
+<section id="application" data-aos="fade-up">
+<style>
+
+#application body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#f8fafc;
+  color:#1e293b;
+}
+
+/* HEADER */
+#application .header{
+  padding:20px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#ffffff;
+  border-bottom:1px solid #e2e8f0;
+}
+
+#application .header h1{
+  font-size:22px;
+  color:#16a34a;
+}
+
+#application .back-btn{
+  padding:8px 15px;
+  background:#16a34a;
+  border:none;
+  border-radius:6px;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* TITLE */
+#application .title{
+  text-align:center;
+  padding:50px 20px 30px;
+}
+
+#application .title h2{
+  font-size:36px;
+}
+
+#application .title p{
+  color:#64748b;
+}
+
+/* CARD GRID */
+#application .container{
+  padding:20px 40px 60px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:25px;
+}
+
+/* CARD */
+#application .card{
+  background:#ffffff;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  transition:0.3s;
+  border-left:5px solid #16a34a;
+}
+
+#application .card h3{
+  margin-bottom:12px;
+  color:#16a34a;
+}
+
+#application .card p{
+  font-size:15px;
+  line-height:1.7;
+  margin-bottom:15px;
+}
+
+#application .card ul{
+  padding-left:18px;
+}
+
+#application .card li{
+  font-size:14px;
+  margin-bottom:6px;
+}
+
+/* HOVER EFFECT */
+#application .card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+</style>
+</head>
+
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+<!-- TITLE -->
+<div class="title">
+  <h2>Applications of Our Chemicals</h2>
+  <p>Delivering reliable chemical solutions across multiple industries</p>
+</div>
+
+<!-- CARDS -->
+<div class="container">
+
+  <div class="card">
+    <h3>Water Treatment Industry</h3>
+    <p>
+      Our chemicals are widely used in water purification and wastewater treatment 
+      processes to ensure safe and clean water.
+    </p>
+    <ul>
+      <li>Drinking water purification</li>
+      <li>Industrial wastewater treatment</li>
+      <li>Coagulation & flocculation process</li>
+      <li>Improves water clarity and safety</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Pulp & Paper Industry</h3>
+    <p>
+      Used in improving paper quality, strength, and manufacturing efficiency.
+    </p>
+    <ul>
+      <li>Paper sizing chemicals</li>
+      <li>Improves print quality</li>
+      <li>Enhances fiber bonding</li>
+      <li>Boosts production efficiency</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Textile Industry</h3>
+    <p>
+      Our chemicals help in dyeing, bleaching, and finishing processes.
+    </p>
+    <ul>
+      <li>Dye fixing & color enhancement</li>
+      <li>Fabric treatment processes</li>
+      <li>Uniform color distribution</li>
+      <li>Improves fabric durability</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Agriculture Sector</h3>
+    <p>
+      Provides essential nutrients and improves soil health for better crop yield.
+    </p>
+    <ul>
+      <li>Micronutrients supply</li>
+      <li>Soil fertility improvement</li>
+      <li>Boosts plant growth</li>
+      <li>Enhances crop productivity</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Pharmaceutical Industry</h3>
+    <p>
+      High purity chemicals used in medicines and healthcare applications.
+    </p>
+    <ul>
+      <li>Drug formulation</li>
+      <li>Medical chemical usage</li>
+      <li>Antacid production</li>
+      <li>Maintains quality standards</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>General Industrial Use</h3>
+    <p>
+      Widely used in manufacturing, cleaning, and chemical processing industries.
+    </p>
+    <ul>
+      <li>Metal cleaning</li>
+      <li>pH control processes</li>
+      <li>Chemical manufacturing</li>
+      <li>Improves industrial efficiency</li>
+    </ul>
+  </div>
+
+  <div class="card">
+  <h3>Paper Making Industry</h3>
+  <p>
+    Poly Aluminium Chloride (PAC) is widely used as a sizing and retention agent in neutral and alkaline paper production.
+  </p>
+  <ul>
+    <li>Superior control of anionic substances</li>
+    <li>Improves filler and fines retention</li>
+    <li>Enhances paper quality</li>
+    <li>Improves drainage and machine speed</li>
+    <li>Reduces machine downtime</li>
+    <li>Minimizes deposits like pitch and stickies</li>
+    <li>Easy wet-end chemistry management</li>
+    <li>Reduces usage of other additives</li>
+    <li>Works efficiently with calcium carbonate fillers</li>
+    <li>Supports high-speed paper operations</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>Wet-End Process Benefits</h3>
+  <p>
+    PAC acts as a powerful fixative and improves overall process efficiency in paper manufacturing.
+  </p>
+  <ul>
+    <li>Better retention and drainage aid</li>
+    <li>Forms strong alumina species faster than alum</li>
+    <li>Compatible with high molecular weight polymers</li>
+    <li>Reduces acidity in mill water</li>
+    <li>Improves runnability of machines</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>Waste Water Treatment</h3>
+  <p>
+    PAC is an effective coagulant for treating wastewater with superior performance compared to traditional chemicals.
+  </p>
+  <ul>
+    <li>Requires less alkali addition</li>
+    <li>Better floc formation and faster settling</li>
+    <li>Improves turbidity, color, COD & BOD removal</li>
+    <li>Works at lower dosage levels</li>
+    <li>Produces less sludge</li>
+    <li>Very low residual aluminium</li>
+    <li>Low heavy metal content</li>
+    <li>Reduces load on treatment plants</li>
+    <li>Cost-effective compared to alum</li>
+  </ul>
+</div>
+
+<div class="card">
+  <h3>Comparison: PAC vs Alum</h3>
+  <p>
+    PAC offers significant advantages over Aluminium Sulphate in multiple operational aspects.
+  </p>
+  <ul>
+    <li>Lower consumption compared to alum</li>
+    <li>Moderate pH reduction (alum causes high reduction)</li>
+    <li>Lower system salinity</li>
+    <li>Better COD & BOD reduction</li>
+    <li>No gypsum formation</li>
+    <li>No CO₂ generation</li>
+    <li>Very low sludge formation</li>
+    <li>Improved CSB reduction</li>
+  </ul>
+</div>
+
+</div>
+</section>
+<section id="news" data-aos="fade-up">
+  
+<style>
+
+#news body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#f8fafc;
+  color:#1e293b;
+}
+
+/* NAVBAR (FINAL CLEAN) */
+#news .navbar{
+  height:70px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 40px;
+  background:#ffffff;
+  border-bottom:1px solid #e2e8f0;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+
+/* HERO */
+#news .hero{
+  padding:60px 40px 30px;
+  text-align:center;
+}
+
+#news .hero h1{
+  font-size:38px;
+}
+
+#news .hero p{
+  color:#64748b;
+}
+
+/* GRID */
+#news .container{
+  padding:20px 40px 60px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:25px;
+}
+
+/* CARD */
+#news .card{
+  background:#ffffff;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  border-left:5px solid #16a34a;
+  transition:0.3s;
+}
+
+#news .card:hover{
+  transform:translateY(-8px);
+}
+
+#news .card h3{
+  color:#16a34a;
+  margin-bottom:10px;
+}
+
+#news .date{
+  font-size:13px;
+  color:#94a3b8;
+  margin-bottom:10px;
+}
+
+#news .card p{
+  font-size:14px;
+  line-height:1.7;
+}
+
+/* BUTTON */
+#news .btn{
+  margin-top:10px;
+  padding:6px 12px;
+  border:none;
+  background:#16a34a;
+  color:#fff;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* HIDDEN TEXT */
+#news .more{
+  display:none;
+  margin-top:10px;
+}
+
+</style>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Latest News & Updates</h1>
+  <p>Stay updated with industry trends and company insights</p>
+</div>
+
+<!-- BLOGS -->
+<div class="container">
+
+  <div class="card">
+    <div class="date">March 2026</div>
+    <h3>Growing Demand for Water Treatment Chemicals</h3>
+    <p>
+      The demand for water treatment chemicals is increasing due to rising environmental concerns...
+    </p>
+    <div class="more">
+      <p>
+        Industries are focusing on sustainable water management solutions. Chemicals like PAC 
+        and Aluminium Sulphate play a vital role in ensuring safe and clean water for industrial 
+        and domestic use.
+      </p>
+    </div>
+    <button class="btn" onclick="toggle(this)">Read More</button>
+  </div>
+
+  <div class="card">
+    <div class="date">February 2026</div>
+    <h3>Importance of Industrial Chemicals in Manufacturing</h3>
+    <p>
+      Industrial chemicals are essential for improving efficiency and productivity...
+    </p>
+    <div class="more">
+      <p>
+        From metal cleaning to pH control, chemicals are widely used in manufacturing 
+        processes. Choosing the right chemical solutions can significantly reduce costs 
+        and improve output quality.
+      </p>
+    </div>
+    <button class="btn" onclick="toggle(this)">Read More</button>
+  </div>
+
+  <div class="card">
+    <div class="date">January 2026</div>
+    <h3>Agriculture Growth with Modern Fertilizers</h3>
+    <p>
+      Modern agriculture depends heavily on chemical fertilizers for better yield...
+    </p>
+    <div class="more">
+      <p>
+        Fertilizers like Zinc Sulphate and Potassium Sulphate provide essential nutrients 
+        that improve soil fertility and crop productivity, helping farmers achieve better results.
+      </p>
+    </div>
+    <button class="btn" onclick="toggle(this)">Read More</button>
+  </div>
+
+</div>
+
+
+<!-- SCRIPT -->
+<script>
+function toggle(btn){
+  let more = btn.previousElementSibling;
+  if(more.style.display === "block"){
+    more.style.display = "none";
+    btn.innerText = "Read More";
+  } else {
+    more.style.display = "block";
+    btn.innerText = "Read Less";
+  }
+}
+</script>
+
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+</section>
+<section id="certifications" data-aos="fade-up">
+  
+<style>
+
+#certifications body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#f8fafc; 
+  color:#1e293b;
+}
+
+
+/* HERO */
+#certifications .hero{
+  padding:60px 40px 20px;
+  text-align:center;
+}
+
+#certifications .hero h1{
+  font-size:38px;
+}
+
+#certifications .hero p{
+  color:#64748b;
+}
+
+/* CONTAINER */
+#certifications .container{
+  padding:20px 40px 60px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:25px;
+}
+
+/* CARD */
+#certifications .card{
+  background:#ffffff;
+  padding:25px;
+  border-radius:12px;
+  border-left:5px solid #16a34a;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+#certifications .card:hover{
+  transform:translateY(-8px);
+}
+
+#certifications .card h3{
+  color:#16a34a;
+  margin-bottom:10px;
+}
+
+#certifications .card p{
+  line-height:1.7;
+}
+
+/* BUTTON */
+#certifications .btn{
+  margin-top:10px;
+  padding:6px 12px;
+  border:none;
+  background:#16a34a;
+  color:#fff;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+/* HIDDEN */
+#certifications .more{
+  display:none;
+  margin-top:10px;
+}
+
+</style>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Our Certifications</h1>
+  <p>Commitment to quality, compliance, and industry standards</p>
+</div>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <div class="card">
+    <h3>MSME (Udyam Registration)</h3>
+    <p>
+      Green Solutions Pvt Ltd is officially registered under the MSME (Micro, Small & Medium Enterprises) category,
+      recognizing our commitment to structured business practices and industrial growth.
+    </p>
+
+    <div class="more">
+      <p>
+        This certification validates our business as a government-recognized enterprise, enabling us to operate with
+        enhanced credibility in the chemical industry. MSME registration supports our access to financial benefits,
+        subsidies, and priority sector schemes, ensuring sustainable growth and competitive advantage.
+      </p>
+
+      <p>
+        Our MSME certification reflects our dedication to quality manufacturing, regulatory compliance, and
+        responsible industrial practices, making us a trusted partner for clients across multiple sectors.
+      </p>
+    </div>
+
+    <button class="btn" onclick="toggle(this)">Know More</button>
+  </div>
+
+</div>
+
+<script>
+function toggle(btn){
+  let more = btn.previousElementSibling;
+  if(more.style.display === "block"){
+    more.style.display = "none";
+    btn.innerText = "Know More";
+  } else {
+    more.style.display = "block";
+    btn.innerText = "Show Less";
+  }
+}
+</script>
+
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+</section>
+
+<section id="contact" data-aos="fade-up">
+  
+<style>
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#f4fbf6;
+  color:#2e3d2f;
+}
+
+
+/* CONTACT BUTTON */
+.contact-btn{
+  background:#16a34a;
+  color:#fff !important;
+  padding:8px 16px;
+  border-radius:6px;
+}
+
+.contact-btn:hover{
+  background:#15803d;
+}
+
+/* HERO */
+.contact-hero{
+  text-align:center;
+  padding:60px 20px;
+  background:linear-gradient(#e9f7ef,#f4fbf6);
+}
+
+.contact-hero h2{
+  font-size:2.5rem;
+  color:#2d6a4f;
+}
+
+.contact-hero p{
+  margin-top:10px;
+  color:#344e41;
+}
+
+/* MAIN CONTAINER */
+.contact-container{
+  display:flex;
+  flex-wrap:wrap;
+  gap:40px;
+  padding:50px;
+  justify-content:center;
+}
+
+/* INFO BOX */
+.contact-info{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  width:350px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-info h3{
+  margin-bottom:15px;
+  color:#2d6a4f;
+}
+
+.contact-info p{
+  margin-bottom:10px;
+}
+
+/* PARAGRAPH SECTION */
+.contact-text{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  width:350px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-text h3{
+  margin-bottom:15px;
+  color:#2d6a4f;
+}
+
+.contact-text p{
+  color:#555;
+  line-height:1.6;
+}
+
+/* MAP */
+.map{
+  padding:0 40px 40px;
+}
+
+.map iframe{
+  width:100%;
+  height:300px;
+  border-radius:12px;
+  border:none;
+}
+
+/* FOOTER */
+.footer{
+  background:#d8f3dc;
+  padding:40px 20px;
+}
+
+.footer-container{
+  display:flex;
+  gap:40px;
+  flex-wrap:wrap;
+}
+
+.footer-box{
+  flex:1;
+  min-width:250px;
+}
+
+.footer-box h4{
+  margin-bottom:15px;
+  color:#2d6a4f;
+}
+
+.footer-box a{
+  display:block;
+  margin:5px 0;
+  text-decoration:none;
+  color:#344e41;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:20px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .contact-container{
+    flex-direction:column;
+    align-items:center;
+    padding:20px;
+  }
+}
+
+.contact-form{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  width:350px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-form h3{
+  margin-bottom:15px;
+  color:#2d6a4f;
+}
+
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:10px;
+  margin-bottom:10px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  outline:none;
+}
+
+.contact-form button{
+  width:100%;
+  padding:10px;
+  background:#16a34a;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.contact-form button:hover{
+  background:#15803d;
+}
+/* SOCIAL SECTION */
+.social-section{
+  padding:50px 20px;
+  background:#f0fdf4;
+  text-align:center;
+}
+
+.social-section h2{
+  font-size:2rem;
+  margin-bottom:30px;
+  color:#2d6a4f;
+}
+
+.social-container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.social-card{
+  background:white;
+  padding:20px;
+  width:250px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+.social-card:hover{
+  transform:translateY(-5px);
+}
+
+.social-card img{
+  width:50px;
+  margin-bottom:10px;
+}
+
+.social-card h4{
+  margin-bottom:5px;
+  color:#1e293b;
+}
+
+.social-card p{
+  font-size:14px;
+  color:#555;
+  margin-bottom:10px;
+}
+
+.social-card a{
+  display:inline-block;
+  padding:8px 14px;
+  background:#16a34a;
+  color:white;
+  border-radius:6px;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.social-card a:hover{
+  background:#15803d;
+}
+
+/* POPUP */
+.popup{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  opacity:0;
+  visibility:hidden;
+  transition:0.3s;
+  z-index:9999;
+}
+
+.popup.active{
+  opacity:1;
+  visibility:visible;
+}
+
+/* BOX */
+.popup-content{
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  text-align:center;
+  width:300px;
+  animation:pop 0.4s ease;
+}
+
+@keyframes pop{
+  from{transform:scale(0.7); opacity:0;}
+  to{transform:scale(1); opacity:1;}
+}
+
+/* CHECK ICON */
+.checkmark{
+  font-size:40px;
+  color:#16a34a;
+  margin-bottom:10px;
+}
+
+/* BUTTON */
+.popup-content button{
+  margin-top:15px;
+  padding:10px 20px;
+  border:none;
+  background:#16a34a;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.popup-content button:hover{
+  background:#15803d;
+}
+
+/* LOADER */
+.loader{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(255,255,255,0.7);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  visibility:hidden;
+  z-index:9999;
+}
+
+.loader.active{
+  visibility:visible;
+}
+
+.spinner{
+  width:50px;
+  height:50px;
+  border:5px solid #ddd;
+  border-top:5px solid #16a34a;
+  border-radius:50%;
+  animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+  100%{transform:rotate(360deg);}
+}
+
+/* MENU ICON */
+.menu-toggle{
+  display:none;
+  font-size:28px;
+  cursor:pointer;
+}
+
+/* MOBILE STYLE */
+@media(max-width:768px){
+
+  .menu-toggle{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:70px;
+    right:0;
+    background:#fff;
+    width:100%;
+    flex-direction:column;
+    align-items:center;
+    display:none;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+  }
+
+  .nav-links a{
+    margin:15px 0;
+    font-size:16px;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+}
+
+</style>
+</head>
+
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+  const form = document.getElementById("inquiryForm");
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const loader = document.getElementById("loader");
+    loader.classList.add("active");
+
+    fetch("https://script.google.com/macros/s/AKfycbyK4ZeI8Io6DT-6rz-bn9NNsApgrTJMtl8llGwJkC7FG-c-hL3kN7o0gIRVPI5ecVLGQg/exec", {
+      method: "POST",
+      body: new FormData(form)
+    })
+    .then(response => {
+
+      if (!response.ok) {
+        throw new Error("Network response was not ok");
+      }
+
+      return response.text(); // ya json() agar script return karta hai
+    })
+    .then(data => {
+
+      loader.classList.remove("active");
+
+      // SUCCESS POPUP
+      document.getElementById("successPopup").classList.add("active");
+
+      // RESET FORM
+      form.reset();
+
+      setTimeout(()=> closePopup(), 3000);
+
+    })
+    .catch(error => {
+
+      loader.classList.remove("active");
+
+      // ERROR POPUP
+      document.getElementById("errorPopup").classList.add("active");
+
+      console.error(error);
+    });
+
+  });
+
+});
+
+function closePopup(){
+  document.getElementById("successPopup").classList.remove("active");
+}
+
+function closeError(){
+  document.getElementById("errorPopup").classList.remove("active");
+}
+</script>
+
+<!-- HERO -->
+<section class="contact-hero">
+  <h2>Contact Us</h2>
+  <p>We’re here to support your business with reliable chemical solutions</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-container">
+
+  <!-- INFO -->
+  <div class="contact-info">
+    <h3>Get in Touch</h3>
+    <p>📧 Email: green.solution.ahmedabad@gmail.com</p>
+    <p>📞 Phone: +91 9879571387</p>
+    <p>📍 Office: C-503, Shaurya Building, Narol, Ahmedabad</p>
+    <p>🏭 Plant: Kheda, Gujarat</p>
+  </div>
+
+<!-- INQUIRY FORM -->
+<div class="contact-form">
+  <h3>Send Inquiry</h3>
+
+  <form id="inquiryForm">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+
+    <input type="email" name="email" placeholder="Your Email" required>
+
+    <input type="text" name="phone" placeholder="Phone Number" required>
+
+    <input type="text" name="subject" placeholder="Subject">
+
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+
+    <button type="submit">Send Message</button>
+
+    <p id="formStatus"></p>
+
+  </form>
+</div>
+
+<!-- SOCIAL MEDIA SECTION -->
+<section class="social-section">
+
+  <h2>Connect With Us</h2>
+
+  <div class="social-container">
+
+    <!-- LINKEDIN -->
+    <div class="social-card">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+      <h4>LinkedIn</h4>
+      <p>@greensolutions</p>
+      <a href="https://linkedin.com/company/YOUR-COMPANY" target="_blank">Visit Profile</a>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- MAP (UPDATED ADDRESS) -->
+<div class="map">
+  <iframe 
+    src="https://maps.google.com/maps?q=C-503%20Shaurya%20Building%20Narol%20Ahmedabad&t=&z=15&ie=UTF8&iwloc=&output=embed">
+  </iframe>
+  <h4>Ahmedabad Office</h4>
+</div>
+
+<!-- MAP (Factory Address) -->
+<div class="map">
+  <iframe 
+    src="https://www.google.com/maps/place/22%C2%B047'57.0%22N+72%C2%B032'44.4%22E/@22.799167,72.5430921,740m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d22.799167!4d72.545667?entry=ttu&g_ep=EgoyMDI2MDQyNi4wIKXMDSoASAFQAw%3D%3D">
+  </iframe>
+  <h4>Factory Location</h4>
+</div>
+
+<!-- SUCCESS POPUP -->
+<div id="successPopup" class="popup">
+  <div class="popup-content">
+    <div class="checkmark">✔</div>
+    <h3>Inquiry Sent Successfully!</h3>
+    <p>We will contact you soon.</p>
+    <button onclick="closePopup()">OK</button>
+  </div>
+</div>
+
+<!-- ERROR POPUP -->
+<div id="errorPopup" class="popup">
+  <div class="popup-content">
+    <div style="font-size:40px;color:red;">✖</div>
+    <h3>Something went wrong!</h3>
+    <p>Please try again.</p>
+    <button onclick="closeError()">OK</button>
+  </div>
+</div>
+
+<!-- LOADING -->
+<div id="loader" class="loader">
+  <div class="spinner"></div>
+</div>
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>About</h3>
+      <p>Trusted manufacturer of water treatment chemicals.</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p>Email: green.solution.ahmedabad@gmail.com</p>
+      <p>Phone: +91 9879571387</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+      <a href="#application">Applications</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#news">News</a>
+      <a href="#about">About Us</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Green Solutions</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    e.preventDefault();
+
+    document.querySelector(this.getAttribute('href')).scrollIntoView({
+      behavior: 'smooth'
+    });
+  });
+});
+</script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 1000,   // animation speed
+    once: true        // animation only once
+  });
+</script>
+
+
+</body>
+</html>
